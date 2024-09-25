@@ -16,6 +16,6 @@ _(How is it made?)_
 
 An Android mobile application displays a virtual keyboard (and/or other components), listens for events (e.g., a user presses a key, sensors update measurements), and sends them to the wired accessory. The accessory adapts the data and sends it via Bluetooth to the host device(s) while following the HID protocol.
 
-![Simplified architecture graph](https://github.com/miel-uqac/vka1/blob/main/assets/graph_architecture_simplified.png)
+![Simplified architecture graph](https://github.com/miel-uqac/vka2/blob/main/assets/graph_architecture_simplified.png)
 
 * Accessory: [XIAO nRF52840 Sense](https://www.seeedstudio.com/Seeed-XIAO-BLE-Sense-nRF52840-p-5253.html) by Seeed Studio (for prototyping)
