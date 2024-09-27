@@ -32,3 +32,13 @@ Ci-dessous un aperçu de notre flux d'utilisation idéal :
 Pour les croquis : 
 
 ### Fil de fer de l'application 
+#### Ecran d'accueil si pas de microcontrôleur
+![mc](https://github.com/user-attachments/assets/228f86e0-c393-4318-a125-fddca00de376)
+#### Ecran d'accueil si pas de bluetooth
+![bluetooth](https://github.com/user-attachments/assets/b0cf911d-ec07-4799-90be-a73bfb28fadc)
+#### Ecran d'accueil Clavier
+![clavier](https://github.com/user-attachments/assets/8acbf6ae-9284-43eb-9e49-9d8c3ae81249)
+#### Ecran d'ajout de macro
+![macro](https://github.com/user-attachments/assets/2b0053f8-d6bb-4fbd-aba4-11a74a12ba9d)
+#### Ecran de paramètres
+![param](https://github.com/user-attachments/assets/07c37693-1bcd-4202-be08-c89d890af546)
