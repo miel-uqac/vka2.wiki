@@ -35,12 +35,8 @@ Pour les croquis :
 
 | Ecran d'accueil si pas de microcontrôleur  | Ecran d'accueil si pas de bluetooth |
 | :--------------- | -----:|
-| ![mc](https://github.com/user-attachments/assets/228f86e0-c393-4318-a125-fddca00de376)  |   ![bluetooth](https://github.com/user-attachments/assets/b0cf911d-ec07-4799-90be-a73bfb28fadc)        | 
+| ![mc](https://github.com/user-attachments/assets/228f86e0-c393-4318-a125-fddca00de376)  |  ![bluetooth](https://github.com/user-attachments/assets/4573d44b-4005-43d2-b0ec-064587e9251d) |
 
-#### Ecran d'accueil si pas de microcontrôleur                    Ecran d'accueil si pas de bluetooth
-![mc](https://github.com/user-attachments/assets/228f86e0-c393-4318-a125-fddca00de376)  ![bluetooth](https://github.com/user-attachments/assets/b0cf911d-ec07-4799-90be-a73bfb28fadc)
-#### Ecran d'accueil si pas de bluetooth
-![bluetooth](https://github.com/user-attachments/assets/b0cf911d-ec07-4799-90be-a73bfb28fadc)
 #### Ecran d'accueil Clavier
 ![clavier](https://github.com/user-attachments/assets/8acbf6ae-9284-43eb-9e49-9d8c3ae81249)
 #### Ecran d'ajout de macro
