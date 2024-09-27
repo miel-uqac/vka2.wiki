@@ -29,6 +29,7 @@ Ci-dessous un aperçu de notre flux d'utilisation idéal :
 ![diagrammes drawio](https://github.com/user-attachments/assets/76995f53-6aee-4aa7-8c0a-7e63757ac4e4)
 
 ### Croquis de l'application
+Voici les croquis que nous avons réalisé :
 #### Croquis de la page du clavier
 | Croquis Style 1  | Croquis Style 2 | Croquis Style 1 Horizontal|
 | :---------------: | :---------------:|:---------------:|
@@ -38,6 +39,7 @@ Ci-dessous un aperçu de notre flux d'utilisation idéal :
 | :---------------: | :---------------:|
 |![c_param1](https://github.com/user-attachments/assets/ce39b2fa-ec37-4d5e-a6d4-07d0321af91e)|![c_param2](https://github.com/user-attachments/assets/c23d8d82-efba-4b7d-910b-f8f633b459b6)|
 ### Fil de fer de l'application
+Pour finir voici le fil de fer de notre application :
 #### Ecran d'accueil
 | Ecran d'accueil si pas de microcontrôleur  | Ecran d'accueil si pas de bluetooth | Ecran d'accueil Clavier|
 | :---------------: | :---------------:|:---------------:|
