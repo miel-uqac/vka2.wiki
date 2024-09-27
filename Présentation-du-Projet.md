@@ -15,6 +15,7 @@ Il y a beaucoup d'applications sur le Playstore, celle que j'ai retenues sont :
 * Bluetooth Keyboard and mouse (fonctionnalités basiques gratuites), connecte directement la tablette à l’ordinateur en Bluetooth 
 * Remote mouse (nécessite une application sur l’ordinateur)
 * Clavier bluetooth VB (manque de personnalisation sur le clavier)
+
 La plupart des applications connecte l'appareil en Bluetooth à la cible en tant que tablette ou téléphone, cela pourrait ne pas fonctionner avec des consoles et rend parfois les connexions capricieuses, c'est là où intervient l'ensemble microcontrôleur/appareil tactile qui fait passer le mobile pour un clavier aux yeux de la cible.
 
 ### Public cible
