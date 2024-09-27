@@ -1,0 +1,33 @@
+#Projet Klavier
+## Projet
+###Concept
+Un clavier est plutôt contraignant au niveau des possibilités d’utilisations (niveau posture)./
+Pour répondre à ce problème, notre application qui permet de transformer le téléphone/tablette en clavier connecté Bluetooth à l’aide d’un microcontrôleur.
+
+###Fonctionnalités
+* Utilisation d'un microcontrôleur 
+* Clavier avec auto complétion et correction
+* Color picker
+* Macro
+
+###Etat de l'art
+Il y a beaucoup d'applications sur le Playstore, celle que j'ai retenues sont : 
+* Bluetooth Keyboard and mouse (fonctionnalités basiques gratuites), connecte directement la tablette à l’ordinateur en Bluetooth 
+* Remote mouse (nécessite une application sur l’ordinateur)
+* Clavier bluetooth VB (manque de personnalisation sur le clavier)
+La plupart des applications connecte l'appareil en Bluetooth à la cible en tant que tablette ou téléphone, cela pourrait ne pas fonctionner avec des consoles et rend parfois les connexions capricieuses, c'est là où intervient l'ensemble microcontrôleur/appareil tactile qui fait passer le mobile pour un clavier aux yeux de la cible.
+
+###Public cible
+Voici les différents publics ciblés : 
+* Journalistes
+* Individus qui effectuent beaucoup de réunions
+* Gamers
+
+###Flux d'utilisation
+Ci-dessous un aperçu de notre flux d'utilisation idéal : 
+![diagrammes drawio](https://github.com/user-attachments/assets/76995f53-6aee-4aa7-8c0a-7e63757ac4e4)
+
+### Croquis de l'application
+Pour les croquis : 
+
+### Fil de fer de l'application 
