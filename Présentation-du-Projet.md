@@ -32,14 +32,11 @@ Ci-dessous un aperçu de notre flux d'utilisation idéal :
 #### Croquis de la page du clavier
 | Croquis Style 1  | Croquis Style 2 | Croquis Style 1 Horizontal|
 | :---------------: | :---------------:|:---------------:|
-|![c_clavier1](https://github.com/user-attachments/assets/c8a038cf-157b-4a4b-996c-d62d6de22644)
-|![c_clavier2](https://github.com/user-attachments/assets/ee53fcac-c4ae-46af-bce1-f43187bd77e0)
-|![c_clavierh](https://github.com/user-attachments/assets/4f3a2c2a-a09a-4257-a64a-cb97e894b619)|
+|![c_clavier1](https://github.com/user-attachments/assets/c8a038cf-157b-4a4b-996c-d62d6de22644)|![c_clavier2](https://github.com/user-attachments/assets/ee53fcac-c4ae-46af-bce1-f43187bd77e0)|![c_clavierh](https://github.com/user-attachments/assets/4f3a2c2a-a09a-4257-a64a-cb97e894b619)|
 #### Croquis de la page des paramètres
 | Croquis Style 1  | Croquis Style 2 |
 | :---------------: | :---------------:|
-|![c_param1](https://github.com/user-attachments/assets/ce39b2fa-ec37-4d5e-a6d4-07d0321af91e)
-|![c_param2](https://github.com/user-attachments/assets/c23d8d82-efba-4b7d-910b-f8f633b459b6)|
+|![c_param1](https://github.com/user-attachments/assets/ce39b2fa-ec37-4d5e-a6d4-07d0321af91e)|![c_param2](https://github.com/user-attachments/assets/c23d8d82-efba-4b7d-910b-f8f633b459b6)|
 ### Fil de fer de l'application
 #### Ecran d'accueil
 | Ecran d'accueil si pas de microcontrôleur  | Ecran d'accueil si pas de bluetooth | Ecran d'accueil Clavier|
