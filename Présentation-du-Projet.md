@@ -32,6 +32,11 @@ Ci-dessous un aperçu de notre flux d'utilisation idéal :
 Pour les croquis : 
 
 ### Fil de fer de l'application
+
+| Ecran d'accueil si pas de microcontrôleur  | Ecran d'accueil si pas de bluetooth |
+| :--------------- | -----:|
+| ![mc](https://github.com/user-attachments/assets/228f86e0-c393-4318-a125-fddca00de376)  |   ![bluetooth](https://github.com/user-attachments/assets/b0cf911d-ec07-4799-90be-a73bfb28fadc)        | 
+
 #### Ecran d'accueil si pas de microcontrôleur                    Ecran d'accueil si pas de bluetooth
 ![mc](https://github.com/user-attachments/assets/228f86e0-c393-4318-a125-fddca00de376)  ![bluetooth](https://github.com/user-attachments/assets/b0cf911d-ec07-4799-90be-a73bfb28fadc)
 #### Ecran d'accueil si pas de bluetooth
