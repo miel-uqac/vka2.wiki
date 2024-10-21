@@ -7,3 +7,8 @@ Pour les tests de notre application, nous utilisons :
 Ces modèles sont utilisé avec les débogage sans fil car le microcontrôleur est relié en filaire.
 
 ### Etat d'avancement
+
+Nous avons mis au points nos fonctionnalités principales : 
+* Clavier avec autocomplétion et autocorrection 👍 
+* Macro 👍 
+* 
