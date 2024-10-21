@@ -3,7 +3,7 @@
 ### Environnement de Test
 Pour les tests de notre application, nous utilisons : 
 * Une tablette Lenovo Tab P&& (2nd Gen) de taille 2000*1200 tournant sous Android 13
-* Un téléphone
+* Un téléphone Xiaomi Redmi Note 8 Pro de taille 6.53 pouces avec une résolution de 1080*2340 tournant sous android 10
 
 Ces modèles sont utilisé avec les débogage sans fil car le microcontrôleur est relié en filaire.
 
