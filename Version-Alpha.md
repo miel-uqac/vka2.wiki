@@ -14,8 +14,9 @@ Nous avons mis au points nos fonctionnalités principales :
 * Macro 👍 
 * Utilisation du microcontrôleur 👍 
 * Colorpicker 👎 
+* Souris 👎 
 
-Il nous reste à faire le colorpicker, compléter la gestion de macros, gérer les différents paramètres et surtout rendre l'application plus ergonomique et agréable à utiliser.
+Il nous reste à faire le colorpicker, compléter la gestion de macros, ajouter une gestion type souris, gérer les différents paramètres et surtout rendre l'application plus ergonomique et agréable à utiliser.
 
 ### Eventuelle modifications
 
