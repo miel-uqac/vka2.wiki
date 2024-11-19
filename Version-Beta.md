@@ -53,7 +53,7 @@ Une dictée de deux phrases est réalisée dans les situations suivantes :
 ### **Questions à poser aux utilisateurs**
 
 Voici les questions prévues pour recueillir des retours utilisateurs :  
-1. Quels sont vos ressentis concernant la **vitesse d'écriture** et la **maniabilité de la souris** ?  
+1. Quels sont vos ressentis concernant la **vitesse d'écriture** ?  
 2. Quels sont vos ressentis concernant la **maniabilité de la souris** ?
 2. **Classez les différentes situations** testées selon votre préférence.  
 3. Dans quelles situations vous verriez-vous utiliser cette application ?  
