@@ -27,19 +27,7 @@ Après analyse, nous avons constaté une limitation concernant la personnalisati
 
 ### **Scénario**
 
-#### **1. Découverte de l'application (sur tablette)**
-
-Étapes proposées :  
-1. **Connexion physique** du microcontrôleur (microcontrôleur → tablette).  
-2. **Connexion Bluetooth** du microcontrôleur (microcontrôleur → ordinateur).  
-3. Exploration de la page principale :  
-   - Découverte du clavier (auto-complétion).  
-   - Utilisation de la souris (clic gauche/droit, défilement).  
-   - Utilisation des macros (présélectionnées et ajoutées).  
-   - Test du **ColorPicker**.  
-   - Paramètres : essai du mode sombre et des layouts clavier.  
-
-#### **2. Test d'écriture sur différents appareils dans différentes positions**
+#### **Première tâche**
 
 **Scénario de test :**  
 Une dictée de deux phrases est réalisée dans les situations suivantes :  
@@ -47,6 +35,16 @@ Une dictée de deux phrases est réalisée dans les situations suivantes :
 - Sur tablette, **position debout**.  
 - Sur téléphone, **position assise**.  
 - Sur téléphone, **position debout**.  
+
+#### **Seconde tâche**
+
+Utiliser les macros afin de sélectionner entièrement le texte précédent, le couper et le coller.
+
+#### **Troisième tâche**
+
+Etapes : 
+- Selectionner et copier le mot automne dans le texte
+- Avec la souris, ouvrir le navigateur et rechercher ce mot
 
 ---
 
@@ -58,3 +56,5 @@ Voici les questions prévues pour recueillir des retours utilisateurs :
 2. **Classez les différentes situations** testées selon votre préférence.  
 3. Dans quelles situations vous verriez-vous utiliser cette application ?  
 4. Sur une échelle de 1 à 10, comment évalueriez-vous la **facilité d'emploi** de l'application ?  
+
+De plus, nous ferons remplir un questionnaire Sus et trois SEQ (une pour chaque tâche).
