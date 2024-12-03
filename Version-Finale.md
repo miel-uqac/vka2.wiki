@@ -1,1 +1,36 @@
-b
+# **Projet Klavier**
+
+## **Version Finale**
+
+### **Configuration pour utilisation**
+
+Voici les différentes étapes pour utiliser l'application : 
+- Connecter le microcontrôleur à l'ordinateur (de façon filaire) et ajouter le code Python et les librairies de la branche (sous vka2/board) sur le MC.
+![image](https://github.com/user-attachments/assets/5ad368d6-9462-4fca-a66e-9b2246ab8dae)
+- Connecter le microcontrôleur à la tablette (de façon filaire) et le connecter en bluetooth au PC
+![image](https://github.com/user-attachments/assets/2fb7c03c-d9ba-4794-8c1e-06b4486f5da7)
+- Vous pouvez ouvrir l'application et commencer à l'utiliser
+
+
+### **Rapport d'avancement**
+
+Pour la version Finale, toutes nos fonctionnalités principales ont été implémentées : 
+- Microcontrôleur 
+- Auto complétion et correction
+- Color picker
+- Macros
+- Sélection de clavier
+- Souris
+
+**Prochaines étapes** :  
+- Mémoriser les macros sélectionnées par l'utilisateur.   
+- Gérer la verticalité (compatibilité portrait/paysage).  
+- Laisser à l'utilisateur le choix des données renvoyés par le ColorPicker (transparence/canaux RGB)  
+- Ajouter des flèches directionnelles
+
+
+### **Retour Test**
+
+#### **Données quantitative**
+#### **Données qualitative**
+
