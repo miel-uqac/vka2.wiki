@@ -32,6 +32,12 @@ Pour la version Finale, toutes nos fonctionnalités principales ont été implé
 ### **Retour Test**
 
 #### **Données quantitative**
+![image](https://github.com/user-attachments/assets/62143a78-a6fe-4104-8810-d8273dc5902f)
+![image](https://github.com/user-attachments/assets/92c6132d-892c-41f7-a1ed-ba0b992d6c2d)
+![image](https://github.com/user-attachments/assets/72675117-f8e2-4f7a-b0b9-43f5ae997c4a)
+![image](https://github.com/user-attachments/assets/186748a7-d86e-481a-8527-93103fb09aac)
+![image](https://github.com/user-attachments/assets/e65f4ca9-e6bf-4594-a4fa-3db04476955f)
+
 
 #### **Données qualitative**
 Au niveau des retours que les utilisateurs nous ont partagés à l'oral, il a été majoritairement question de : 
