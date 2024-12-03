@@ -37,6 +37,8 @@ Pour la version Finale, toutes nos fonctionnalités principales ont été implé
 ![image](https://github.com/user-attachments/assets/72675117-f8e2-4f7a-b0b9-43f5ae997c4a)
 ![image](https://github.com/user-attachments/assets/186748a7-d86e-481a-8527-93103fb09aac)
 ![image](https://github.com/user-attachments/assets/e65f4ca9-e6bf-4594-a4fa-3db04476955f)
+![image](https://github.com/user-attachments/assets/01a6bdb5-c952-48c8-b8a3-cdf486779874)
+
 
 
 #### **Données qualitative**
