@@ -63,7 +63,7 @@ Au niveau des retours que les utilisateurs nous ont partagés à l'oral, il a é
 - Manque de précision de la souris.
 - Difficile de voir la zone de la souris.
 - En général, les utilisateurs trouvait la vitesse d'écriture équivalente ou supérieure à un clavier d'ordinateur.
-- Les utilisateurs se vient bien utiliser cette application pour controller leur appareil dans une posture distante et plus confortable que classiquement (dans le lit par exemple)
+- Les utilisateurs se vient bien utiliser cette application pour contrôler leur appareil dans une posture distante et plus confortable que classiquement (dans le lit par exemple)
 
 Pour la première tâche où les utilisateurs utilisait l'application dans différentes position, le classement de préférences des postures est le suivant : 
 1. téléphone assis
