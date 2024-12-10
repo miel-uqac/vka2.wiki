@@ -33,12 +33,22 @@ Pour la version Finale, toutes nos fonctionnalités principales ont été implé
 
 #### **Données quantitative**
 ![image](https://github.com/user-attachments/assets/62143a78-a6fe-4104-8810-d8273dc5902f)
-![image](https://github.com/user-attachments/assets/92c6132d-892c-41f7-a1ed-ba0b992d6c2d)
-![image](https://github.com/user-attachments/assets/72675117-f8e2-4f7a-b0b9-43f5ae997c4a)
-![image](https://github.com/user-attachments/assets/186748a7-d86e-481a-8527-93103fb09aac)
-![image](https://github.com/user-attachments/assets/e65f4ca9-e6bf-4594-a4fa-3db04476955f)
-![image](https://github.com/user-attachments/assets/01a6bdb5-c952-48c8-b8a3-cdf486779874)
+On peut voir que la position debout permet, en moyenne, une réalisation plus rapide que la position assise. On remarque aussi que le téléphone est, en moyenne, plus rapide que la tablette.
 
+![image](https://github.com/user-attachments/assets/92c6132d-892c-41f7-a1ed-ba0b992d6c2d)
+En moyenne, le temps mis pour compléter la tâche des macros est de 37,8 secondes.
+
+![image](https://github.com/user-attachments/assets/72675117-f8e2-4f7a-b0b9-43f5ae997c4a)
+En moyenne, le temps mis pour compléter la tâche de recherche est de 31 secondes.
+
+![image](https://github.com/user-attachments/assets/186748a7-d86e-481a-8527-93103fb09aac)
+Le System Usability Score moyen que l'application a obtenu est de 69.6, ce qui est aux alentours de 68 ce qui est plutôt acceptable.
+
+![image](https://github.com/user-attachments/assets/e65f4ca9-e6bf-4594-a4fa-3db04476955f)
+En moyenne, les personnes utilisatrices ont trouvé la dictée et la recherche plus simple que la tâche des macros.
+
+![image](https://github.com/user-attachments/assets/01a6bdb5-c952-48c8-b8a3-cdf486779874)
+L'application a obtenue une note de facilité d'emploi moyenne de 7,2/10.
 
 
 #### **Données qualitative**
