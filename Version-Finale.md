@@ -60,10 +60,10 @@ L'application a obtenue une note de facilité d'emploi moyenne de 7,2/10.
 
 #### **Données qualitative**
 Au niveau des retours que les utilisateurs nous ont partagés à l'oral, il a été majoritairement question de : 
-- Manque de précision de la souris.
-- Difficile de voir la zone de la souris.
+- Manque de précision de la souris, le problème a été réglé en ajoutant une sensibilité réglable dans les paramètres de l'application.
+- Difficile de voir la zone de la souris, on a donc mis une image de souris dessus pour rendre son utilité plus discernable.
 - En général, les utilisateurs trouvait la vitesse d'écriture équivalente ou supérieure à un clavier d'ordinateur.
-- Les utilisateurs se vient bien utiliser cette application pour contrôler leur appareil dans une posture distante et plus confortable que classiquement (dans le lit par exemple)
+- Les utilisateurs se vient bien utiliser cette application pour contrôler leur appareil dans une posture distante et plus confortable que classiquement (dans le lit par exemple).
 
 Pour la première tâche où les utilisateurs utilisait l'application dans différentes position, le classement de préférences des postures est le suivant : 
 1. téléphone assis
@@ -71,4 +71,4 @@ Pour la première tâche où les utilisateurs utilisait l'application dans diff�
 3. tablette assis
 4. tablette debout
 
-
+On voit donc bien une domination du petit format, ce qui est logique puisqu'il est généralement compliqué d'utiliser un clavier  sur une tablette
