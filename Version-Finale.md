@@ -16,7 +16,7 @@ Voici les différentes étapes pour utiliser l'application :
 
 Pour la version Finale, toutes nos fonctionnalités principales ont été implémentées : 
 - Microcontrôleur 
-- Auto complétion et correction
+- Clavier avec autocomplétion et autocorrection
 - Color picker
 - Macros
 - Sélection de clavier
